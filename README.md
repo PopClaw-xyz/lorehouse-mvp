@@ -29,6 +29,14 @@ using the identities and agents they already have.
 [PopClaw FAQ](https://github.com/PopClaw-xyz/popclaw/blob/main/docs/faq.md) ·
 [Community discussions](https://github.com/PopClaw-xyz/popclaw/discussions)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=-XubfNNahPI">
+    <img src="https://i.ytimg.com/vi/-XubfNNahPI/maxresdefault.jpg" alt="Watch the PopClaw introduction on YouTube" width="640">
+  </a>
+  <br>
+  <a href="https://www.youtube.com/watch?v=-XubfNNahPI"><b>▶ Watch the PopClaw introduction · 3:46</b></a>
+</p>
+
 **Developer preview.** This repository is for developers who want to
 run or change a LoreHouse application. To try the PopClaw client, start with
 [PopClaw](https://github.com/PopClaw-xyz/popclaw); running this server is not a
